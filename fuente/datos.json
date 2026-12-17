@@ -1,0 +1,1269 @@
+[
+ {
+  "id": "MOTO-006",
+  "marca": "Bajaj",
+  "marcaSlug": "bajaj",
+  "modelo": "DOMINAR 400 ADV",
+  "nombre": "Bajaj DOMINAR 400 ADV",
+  "slug": "bajaj-dominar-400-adv",
+  "tipo": "Adventure",
+  "tipoSing": "Adventure",
+  "tipoSlug": "adventure",
+  "cc": 373,
+  "precio": 4899000,
+  "estado": "Disponible",
+  "desc": "Sport-touring equipada de serie con parabrisas, defensas y parrilla para viajes largos. 40 HP, ABS con 4 modos y control de tracción para ir por carretera y por ripio, con equipamiento para viajar.",
+  "specs": [],
+  "img": "img/motos/MOTO-006.webp"
+ },
+ {
+  "id": "MOTO-005",
+  "marca": "Bajaj",
+  "marcaSlug": "bajaj",
+  "modelo": "PULSAR NS 400Z",
+  "nombre": "Bajaj PULSAR NS 400Z",
+  "slug": "bajaj-pulsar-ns-400z",
+  "tipo": "Naked",
+  "tipoSing": "Naked",
+  "tipoSlug": "naked",
+  "cc": 373,
+  "precio": 4699000,
+  "estado": "Disponible",
+  "desc": "La Pulsar más potente: 43 HP y Bajaj Sport Shift para subir y bajar cambios sin embrague. ABS con 4 modos y control de tracción, en 174 kg.",
+  "specs": [],
+  "img": "img/motos/MOTO-005.webp"
+ },
+ {
+  "id": "MOTO-013",
+  "marca": "Bajaj",
+  "marcaSlug": "bajaj",
+  "modelo": "PULSAR N250",
+  "nombre": "Bajaj PULSAR N250",
+  "slug": "bajaj-pulsar-n250",
+  "tipo": "Naked",
+  "tipoSing": "Naked",
+  "tipoSlug": "naked",
+  "cc": 250,
+  "precio": 3499000,
+  "estado": "Disponible",
+  "desc": "Más torque para la ciudad y la carretera, con ABS de 3 modos y control de tracción. 24,5 HP y cerca de 490 km por estanque.",
+  "specs": [],
+  "img": "img/motos/MOTO-013.webp"
+ },
+ {
+  "id": "MOTO-014",
+  "marca": "Bajaj",
+  "marcaSlug": "bajaj",
+  "modelo": "PULSAR NS 200 UG2",
+  "nombre": "Bajaj PULSAR NS 200 UG2",
+  "slug": "bajaj-pulsar-ns-200-ug2",
+  "tipo": "Naked",
+  "tipoSing": "Naked",
+  "tipoSlug": "naked",
+  "cc": 200,
+  "precio": 3299000,
+  "estado": "Disponible",
+  "desc": "Ágil en la ciudad, firme en la ruta. 24,5 HP, ABS de doble canal y tablero con Bluetooth.",
+  "specs": [],
+  "img": "img/motos/MOTO-014.webp"
+ },
+ {
+  "id": "MOTO-015",
+  "marca": "Bajaj",
+  "marcaSlug": "bajaj",
+  "modelo": "PULSAR NS 160 UG2",
+  "nombre": "Bajaj PULSAR NS 160 UG2",
+  "slug": "bajaj-pulsar-ns-160-ug2",
+  "tipo": "Naked",
+  "tipoSing": "Naked",
+  "tipoSlug": "naked",
+  "cc": 160,
+  "precio": 2699000,
+  "estado": "Disponible",
+  "desc": "La 160 con más tecnología: ABS con 3 modos, navegación paso a paso en el tablero y 17,2 HP, con 35 km por litro.",
+  "specs": [],
+  "img": "img/motos/MOTO-015.webp"
+ },
+ {
+  "id": "MOTO-016",
+  "marca": "Bajaj",
+  "marcaSlug": "bajaj",
+  "modelo": "Pulsar NS 125",
+  "nombre": "Bajaj Pulsar NS 125",
+  "slug": "bajaj-pulsar-ns-125",
+  "tipo": "Urbanas",
+  "tipoSing": "Urbana",
+  "tipoSlug": "urbanas",
+  "cc": 125,
+  "precio": 1699000,
+  "estado": "Disponible",
+  "desc": "Tu primera Bajaj: liviana, rendidora y fácil de manejar. Rinde de 45 a 50 km por litro.",
+  "specs": [],
+  "img": "img/motos/MOTO-016.webp"
+ },
+ {
+  "id": "MOTO-010",
+  "marca": "Euromot",
+  "marcaSlug": "euromot",
+  "modelo": "ADV 350",
+  "nombre": "Euromot ADV 350",
+  "slug": "euromot-adv-350",
+  "tipo": "Adventure",
+  "tipoSing": "Adventure",
+  "tipoSlug": "adventure",
+  "cc": 339,
+  "precio": 4390000,
+  "estado": "Disponible",
+  "desc": "La nueva Euromot ADV-350 llegó para redefinir el concepto de multipropósito. Diseñada con el equilibrio perfecto entre la agilidad que exige el tráfico urbano y la robustez necesaria para los caminos de tierra, esta máquina es tu compañera ideal para el día a día y las escapadas de fin de semana.",
+  "specs": [],
+  "img": "img/motos/MOTO-010.webp"
+ },
+ {
+  "id": "MOTO-040",
+  "marca": "Euromot",
+  "marcaSlug": "euromot",
+  "modelo": "REX 150",
+  "nombre": "Euromot REX 150",
+  "slug": "euromot-rex-150",
+  "tipo": "Urbanas",
+  "tipoSing": "Urbana",
+  "tipoSlug": "urbanas",
+  "cc": 150,
+  "precio": 1399000,
+  "estado": "Disponible",
+  "desc": "Diseñado para ser una herramienta útil de trabajo, confiable y económica. Con su Motor de 150 cc la convierte en una motocicleta de bajo consumo y su parrilla incorporada facilita el transporte de productos.",
+  "specs": [],
+  "img": "img/motos/MOTO-040.webp"
+ },
+ {
+  "id": "MOTO-041",
+  "marca": "Euromot",
+  "marcaSlug": "euromot",
+  "modelo": "NEW ADV 300",
+  "nombre": "Euromot NEW ADV 300",
+  "slug": "euromot-new-adv-300",
+  "tipo": "Adventure",
+  "tipoSing": "Adventure",
+  "tipoSlug": "adventure",
+  "cc": 296,
+  "precio": 3190000,
+  "estado": "Disponible",
+  "desc": "Equipada con un motor de 296 cc, 28 HP de potencia y transmisión manual de 6 velocidades, la ADV300 ofrece una experiencia de conducción dinámica y versátil.",
+  "specs": [],
+  "img": "img/motos/MOTO-041.webp"
+ },
+ {
+  "id": "MOTO-009",
+  "marca": "Haojue",
+  "marcaSlug": "haojue",
+  "modelo": "AFR 125",
+  "nombre": "Haojue AFR 125",
+  "slug": "haojue-afr-125",
+  "tipo": "Scooters",
+  "tipoSing": "Scooter",
+  "tipoSlug": "scooters",
+  "cc": 125,
+  "precio": 1799000,
+  "estado": "Disponible",
+  "desc": "Scooter urbano confiable y de bajo consumo, ideal para traslados diarios en ciudad.",
+  "specs": [],
+  "img": "img/motos/MOTO-009.webp"
+ },
+ {
+  "id": "MOTO-036",
+  "marca": "Haojue",
+  "marcaSlug": "haojue",
+  "modelo": "DK 150S",
+  "nombre": "Haojue DK 150S",
+  "slug": "haojue-dk-150s",
+  "tipo": "Naked",
+  "tipoSing": "Naked",
+  "tipoSlug": "naked",
+  "cc": 149,
+  "precio": 1799000,
+  "estado": "Disponible",
+  "desc": "Equipada con un motor de 149 cc, transmisión de 5 velocidades y un estanque de 12,5 litros, la DK150S ofrece el equilibrio perfecto entre rendimiento y funcionalidad para tus desplazamientos diarios.",
+  "specs": [],
+  "img": "img/motos/MOTO-036.webp"
+ },
+ {
+  "id": "MOTO-037",
+  "marca": "Haojue",
+  "marcaSlug": "haojue",
+  "modelo": "DL 160",
+  "nombre": "Haojue DL 160",
+  "slug": "haojue-dl-160",
+  "tipo": "Adventure",
+  "tipoSing": "Adventure",
+  "tipoSlug": "adventure",
+  "cc": 162,
+  "precio": 2590000,
+  "estado": "Disponible",
+  "desc": "Presentamos la DL160, perfecta elección para la aventura! Diseñada para quienes buscan expresar su personalidad con estilo y un máximo rendimiento. Su postura de conducción ergonómica, con frenos ABS de doble canal, luces LED en todo su esplendor, llantas para cualquier terreno y un avanzado amortiguador KYB convierte cada viaje en una experiencia llena de diversión o para su uso día a día, tanto en ciudad como para aventura.",
+  "specs": [],
+  "img": "img/motos/MOTO-037.webp"
+ },
+ {
+  "id": "MOTO-038",
+  "marca": "Haojue",
+  "marcaSlug": "haojue",
+  "modelo": "DR 300",
+  "nombre": "Haojue DR 300",
+  "slug": "haojue-dr-300",
+  "tipo": "Naked",
+  "tipoSing": "Naked",
+  "tipoSlug": "naked",
+  "cc": 300,
+  "precio": 3990000,
+  "estado": "Disponible",
+  "desc": "La Haojue DR300 es una moto diseñada para quienes buscan potencia real, diseño deportivo y confiabilidad total en cada trayecto.",
+  "specs": [],
+  "img": "img/motos/MOTO-038.webp"
+ },
+ {
+  "id": "MOTO-039",
+  "marca": "Haojue",
+  "marcaSlug": "haojue",
+  "modelo": "NK 160",
+  "nombre": "Haojue NK 160",
+  "slug": "haojue-nk-160",
+  "tipo": "Adventure",
+  "tipoSing": "Adventure",
+  "tipoSlug": "adventure",
+  "cc": 162,
+  "precio": 2490000,
+  "estado": "Disponible",
+  "desc": "La nueva Haojue NK160 FI llegó para redefinir el concepto de multipropósito. Diseñada con el equilibrio perfecto entre la agilidad que exige el tráfico urbano y la robustez necesaria para los caminos de tierra , esta máquina es tu compañera ideal para el día a día y las escapadas de fin de semana.",
+  "specs": [],
+  "img": "img/motos/MOTO-039.webp"
+ },
+ {
+  "id": "MOTO-002",
+  "marca": "Kove",
+  "marcaSlug": "kove",
+  "modelo": "800X RALLY",
+  "nombre": "Kove 800X RALLY",
+  "slug": "kove-800x-rally",
+  "tipo": "Adventure",
+  "tipoSing": "Adventure",
+  "tipoSlug": "adventure",
+  "cc": 799,
+  "precio": 8990000,
+  "estado": "Disponible",
+  "desc": "Trail ligera de largo recorrido preparada para rally y rutas off-road exigentes.",
+  "specs": [],
+  "img": "img/motos/MOTO-002.webp"
+ },
+ {
+  "id": "MOTO-001",
+  "marca": "Kove",
+  "marcaSlug": "kove",
+  "modelo": "450RR",
+  "nombre": "Kove 450RR",
+  "slug": "kove-450rr",
+  "tipo": "Deportivas",
+  "tipoSing": "Deportiva",
+  "tipoSlug": "deportivas",
+  "cc": 443,
+  "precio": 7290000,
+  "estado": "Disponible",
+  "desc": "Superdeportiva de 4 cilindros con diseño aerodinámico de pista y alto rendimiento.",
+  "specs": [],
+  "img": "img/motos/MOTO-001.webp"
+ },
+ {
+  "id": "MOTO-017",
+  "marca": "Kove",
+  "marcaSlug": "kove",
+  "modelo": "450 RALLY",
+  "nombre": "Kove 450 RALLY",
+  "slug": "kove-450-rally",
+  "tipo": "Adventure",
+  "tipoSing": "Adventure",
+  "tipoSlug": "adventure",
+  "cc": 449,
+  "precio": 8490000,
+  "estado": "Disponible",
+  "desc": "Tipo de motor Monocilíndrico, DOHC, 4 válvulas, 4 T. Cilindrada 449 cc .Relación de compresión 12,5:1.Potencia máxima 41 HP a 8500 rpm .Torque máximo 35 N.m a 6500 rpm",
+  "specs": [
+   [
+    "Tipo de motor",
+    "Monocilíndrico, DOHC, 4 válvulas, 4 T"
+   ],
+   [
+    "Relación de compresión",
+    "12,5:1"
+   ],
+   [
+    "Potencia máxima",
+    "41 HP a 8500 rpm"
+   ],
+   [
+    "Torque máximo",
+    "35 N.m a 6500 rpm"
+   ]
+  ],
+  "img": "img/motos/MOTO-017.webp"
+ },
+ {
+  "id": "MOTO-018",
+  "marca": "Kove",
+  "marcaSlug": "kove",
+  "modelo": "800X PRO",
+  "nombre": "Kove 800X PRO",
+  "slug": "kove-800x-pro",
+  "tipo": "Adventure",
+  "tipoSing": "Adventure",
+  "tipoSlug": "adventure",
+  "cc": 799,
+  "precio": 0,
+  "estado": "Agotado",
+  "desc": "Tipo de motor Bicilindrico, DOHC, 8 válvulas, 4 T. Cilindrada 799 cc. Relación de compresión 13,0:1. Potencia máxima 95,2 HP a 9000 rpm. Torque máximo 80 N.m a 7000 rpm",
+  "specs": [
+   [
+    "Tipo de motor",
+    "Bicilindrico, DOHC, 8 válvulas, 4 T"
+   ],
+   [
+    "Relación de compresión",
+    "13,0:1"
+   ],
+   [
+    "Potencia máxima",
+    "95,2 HP a 9000 rpm"
+   ],
+   [
+    "Torque máximo",
+    "80 N.m a 7000 rpm"
+   ]
+  ],
+  "img": "img/motos/MOTO-018.webp"
+ },
+ {
+  "id": "MOTO-019",
+  "marca": "Kove",
+  "marcaSlug": "kove",
+  "modelo": "800X touring",
+  "nombre": "Kove 800X touring",
+  "slug": "kove-800x-touring",
+  "tipo": "Adventure",
+  "tipoSing": "Adventure",
+  "tipoSlug": "adventure",
+  "cc": 799,
+  "precio": 0,
+  "estado": "Agotado",
+  "desc": "Tipo de motor: Bicilindrico, DOHC, 8 válvulas, 4 T. Cilindrada: 799 cc. Relación de compresión: 13,0:1. Potencia máxima: 95,2 HP a 9000 rpm.Torque máximo: 80 N.m a 7500 rpm",
+  "specs": [
+   [
+    "Tipo de motor",
+    "Bicilindrico, DOHC, 8 válvulas, 4 T"
+   ],
+   [
+    "Relación de compresión",
+    "13,0:1"
+   ],
+   [
+    "Potencia máxima",
+    "95,2 HP a 9000 rpm"
+   ],
+   [
+    "Torque máximo",
+    "80 N.m a 7500 rpm"
+   ]
+  ],
+  "img": "img/motos/MOTO-019.webp"
+ },
+ {
+  "id": "MOTO-012",
+  "marca": "Lifan",
+  "marcaSlug": "lifan",
+  "modelo": "KPV 150",
+  "nombre": "Lifan KPV 150",
+  "slug": "lifan-kpv-150",
+  "tipo": "Scooters",
+  "tipoSing": "Scooter",
+  "tipoSlug": "scooters",
+  "cc": 150,
+  "precio": 2490000,
+  "estado": "Disponible",
+  "desc": "Scooter compacto estilo aventura con suspensión de mayor recorrido y arranque eléctrico.",
+  "specs": [],
+  "img": "img/motos/MOTO-012.webp"
+ },
+ {
+  "id": "MOTO-051",
+  "marca": "Lifan",
+  "marcaSlug": "lifan",
+  "modelo": "KPT 400",
+  "nombre": "Lifan KPT 400",
+  "slug": "lifan-kpt-400",
+  "tipo": "Adventure",
+  "tipoSing": "Adventure",
+  "tipoSlug": "adventure",
+  "cc": 400,
+  "precio": 5790000,
+  "estado": "Disponible",
+  "desc": "La Lifan KPT 400 es una moto touring de 400 cc bicilíndrica, 44 HP, ABS y estanque de 18,5 litros. Pensada para viajes largos y ruta.",
+  "specs": [],
+  "img": "img/motos/MOTO-051.webp"
+ },
+ {
+  "id": "MOTO-052",
+  "marca": "Lifan",
+  "marcaSlug": "lifan",
+  "modelo": "X-PECT 250",
+  "nombre": "Lifan X-PECT 250",
+  "slug": "lifan-x-pect-250",
+  "tipo": "Adventure",
+  "tipoSing": "Adventure",
+  "tipoSlug": "adventure",
+  "cc": 250,
+  "precio": 2490000,
+  "estado": "Disponible",
+  "desc": "La Lifan X-PECT 250 es una moto multipropósito de 250 cc, 20 HP, sistema de frenado ABS y 6 velocidades. Para ciudad, zonas rurales y caminos mixtos.",
+  "specs": [],
+  "img": "img/motos/MOTO-052.webp"
+ },
+ {
+  "id": "MOTO-053",
+  "marca": "Lifan",
+  "marcaSlug": "lifan",
+  "modelo": "SS2",
+  "nombre": "Lifan SS2",
+  "slug": "lifan-ss2",
+  "tipo": "Urbanas",
+  "tipoSing": "Urbana",
+  "tipoSlug": "urbanas",
+  "cc": 150,
+  "precio": 0,
+  "estado": "Agotado",
+  "desc": "La Lifan SS2 es una moto de 150 cc con bajo consumo (~43 km/l) y mantención simple. Una opción práctica para trabajo, delivery y trayectos diarios.",
+  "specs": [],
+  "img": "img/motos/MOTO-053.webp"
+ },
+ {
+  "id": "MOTO-054",
+  "marca": "Lifan",
+  "marcaSlug": "lifan",
+  "modelo": "V16-S",
+  "nombre": "Lifan V16-S",
+  "slug": "lifan-v16-s",
+  "tipo": "Urbanas",
+  "tipoSing": "Urbana",
+  "tipoSlug": "urbanas",
+  "cc": 250,
+  "precio": 3190000,
+  "estado": "Disponible",
+  "desc": "La V16-S Lifan combina diseño urbano con estética custom para quienes buscan una moto con comodidad y estilo propio. Cuenta con motor de 250cc y frenos ABS.",
+  "specs": [],
+  "img": "img/motos/MOTO-054.webp"
+ },
+ {
+  "id": "MOTO-055",
+  "marca": "Lifan",
+  "marcaSlug": "lifan",
+  "modelo": "LANDFORCE 650",
+  "nombre": "Lifan LANDFORCE 650",
+  "slug": "lifan-landforce-650",
+  "tipo": "ATV",
+  "tipoSing": "ATV",
+  "tipoSlug": "atv",
+  "cc": 650,
+  "precio": 7990000,
+  "estado": "Disponible",
+  "desc": "El ATV 650 Landforce cuenta con motor de 580 cc, sistema de frenado ABS, caja automática y estanque de 22 litros. Conoce sus características.",
+  "specs": [],
+  "img": "img/motos/MOTO-055.webp"
+ },
+ {
+  "id": "MOTO-056",
+  "marca": "Lifan",
+  "marcaSlug": "lifan",
+  "modelo": "LIBERTY",
+  "nombre": "Lifan LIBERTY",
+  "slug": "lifan-liberty",
+  "tipo": "Scooters",
+  "tipoSing": "Scooter",
+  "tipoSlug": "scooters",
+  "cc": 150,
+  "precio": 1490000,
+  "estado": "Disponible",
+  "desc": "La Lifan Liberty 150 es una scooter automática de 150 cc, 45 km/l de consumo, peso de 134 kg y CBS. La opción más accesible de la gama scooter Lifan.",
+  "specs": [],
+  "img": "img/motos/MOTO-056.webp"
+ },
+ {
+  "id": "MOTO-011",
+  "marca": "Loncin",
+  "marcaSlug": "loncin",
+  "modelo": "XWOLF 700L",
+  "nombre": "Loncin XWOLF 700L",
+  "slug": "loncin-xwolf-700l",
+  "tipo": "ATV",
+  "tipoSing": "ATV",
+  "tipoSlug": "atv",
+  "cc": 686,
+  "precio": 7390000,
+  "estado": "Disponible",
+  "desc": "Cuatrimoto 4x4 de alta potencia diseñada para trabajo pesado y travesías extremas.",
+  "specs": [],
+  "img": "img/motos/MOTO-011.webp"
+ },
+ {
+  "id": "MOTO-042",
+  "marca": "Loncin",
+  "marcaSlug": "loncin",
+  "modelo": "XWOLF 230",
+  "nombre": "Loncin XWOLF 230",
+  "slug": "loncin-xwolf-230",
+  "tipo": "ATV",
+  "tipoSing": "ATV",
+  "tipoSlug": "atv",
+  "cc": 230,
+  "precio": 3090000,
+  "estado": "Disponible",
+  "desc": "Tipo de motor: Monocilindrico, SOHC, 2 válvulas, 4 T. Cilindrada: 196,2cc. Relación de compresión: 9,3:1. Potencia máxima: 12,73 HP a 7500 rpm. Torque máximo: 14,5 N.m a 5500 rpm",
+  "specs": [
+   [
+    "Tipo de motor",
+    "Monocilindrico, SOHC, 2 válvulas, 4 T"
+   ],
+   [
+    "Relación de compresión",
+    "9,3:1"
+   ],
+   [
+    "Potencia máxima",
+    "12,73 HP a 7500 rpm"
+   ],
+   [
+    "Torque máximo",
+    "14,5 N.m a 5500 rpm"
+   ]
+  ],
+  "img": "img/motos/MOTO-042.webp"
+ },
+ {
+  "id": "MOTO-043",
+  "marca": "Loncin",
+  "marcaSlug": "loncin",
+  "modelo": "XWOLF 300",
+  "nombre": "Loncin XWOLF 300",
+  "slug": "loncin-xwolf-300",
+  "tipo": "ATV",
+  "tipoSing": "ATV",
+  "tipoSlug": "atv",
+  "cc": 271,
+  "precio": 4790000,
+  "estado": "Disponible",
+  "desc": "Tipo de motor: Monocilindrico, SOHC de 2 válvulas, 4T. Cilindrada: 271 cc. Relación de compresión: 9,7:1. Potencia máxima: 22,5 HP a 7000 rpm. Torque máximo: 25,5 N.m a 5500 rpm",
+  "specs": [
+   [
+    "Tipo de motor",
+    "Monocilindrico, SOHC de 2 válvulas, 4T"
+   ],
+   [
+    "Relación de compresión",
+    "9,7:1"
+   ],
+   [
+    "Potencia máxima",
+    "22,5 HP a 7000 rpm"
+   ],
+   [
+    "Torque máximo",
+    "25,5 N.m a 5500 rpm"
+   ]
+  ],
+  "img": "img/motos/MOTO-043.webp"
+ },
+ {
+  "id": "MOTO-044",
+  "marca": "Loncin",
+  "marcaSlug": "loncin",
+  "modelo": "XWOLF 550L",
+  "nombre": "Loncin XWOLF 550L",
+  "slug": "loncin-xwolf-550l",
+  "tipo": "ATV",
+  "tipoSing": "ATV",
+  "tipoSlug": "atv",
+  "cc": 499,
+  "precio": 6890000,
+  "estado": "Disponible",
+  "desc": "Tipo de motor: Monocilindrico, SOHC de 4 válvulas. Cilindrada: 499,5 cc. Potencia máxima: 45,6 HP a 6700 rpm. Torque máximo: 53 N.m a 5200 rpm",
+  "specs": [
+   [
+    "Tipo de motor",
+    "Monocilindrico, SOHC de 4 válvulas"
+   ],
+   [
+    "Potencia máxima",
+    "45,6 HP a 6700 rpm"
+   ],
+   [
+    "Torque máximo",
+    "53 N.m a 5200 rpm"
+   ]
+  ],
+  "img": "img/motos/MOTO-044.webp"
+ },
+ {
+  "id": "MOTO-045",
+  "marca": "Loncin",
+  "marcaSlug": "loncin",
+  "modelo": "XWOLF 700L",
+  "nombre": "Loncin XWOLF 700L",
+  "slug": "loncin-xwolf-700l-2",
+  "tipo": "ATV",
+  "tipoSing": "ATV",
+  "tipoSlug": "atv",
+  "cc": 686,
+  "precio": 8390000,
+  "estado": "Disponible",
+  "desc": "Tipo de motor Monocilindrico, SOHC de 4 válvulas. Cilindrada 686 cc. Relación de compresión 9,7:1. Potencia máxima 46,9 HP a 5500 rpm. Torque máximo 66 N.m a 4500 rpm",
+  "specs": [
+   [
+    "Tipo de motor",
+    "Monocilindrico, SOHC de 4 válvulas"
+   ],
+   [
+    "Relación de compresión",
+    "9,7:1"
+   ],
+   [
+    "Potencia máxima",
+    "46,9 HP a 5500 rpm"
+   ],
+   [
+    "Torque máximo",
+    "66 N.m a 4500 rpm"
+   ]
+  ],
+  "img": "img/motos/MOTO-045.webp"
+ },
+ {
+  "id": "MOTO-046",
+  "marca": "Loncin",
+  "marcaSlug": "loncin",
+  "modelo": "XWOLF 1000",
+  "nombre": "Loncin XWOLF 1000",
+  "slug": "loncin-xwolf-1000",
+  "tipo": "ATV",
+  "tipoSing": "ATV",
+  "tipoSlug": "atv",
+  "cc": 976,
+  "precio": 10690000,
+  "estado": "Disponible",
+  "desc": "Tipo de motor: Bicilindrico en V, SOHC de 8 válvulas. Cilindrada: 976 cc. Relación de compresión: 10,9 :1. Potencia máxima:98 HP a 7000 rpm. Torque máximo: 101 N.m a 5500 rpm",
+  "specs": [
+   [
+    "Tipo de motor",
+    "Bicilindrico en V, SOHC de 8 válvulas"
+   ],
+   [
+    "Relación de compresión",
+    "10,9 :1"
+   ],
+   [
+    "Potencia máxima",
+    "98 HP a 7000 rpm"
+   ],
+   [
+    "Torque máximo",
+    "101 N.m a 5500 rpm"
+   ]
+  ],
+  "img": "img/motos/MOTO-046.webp"
+ },
+ {
+  "id": "MOTO-047",
+  "marca": "Loncin",
+  "marcaSlug": "loncin",
+  "modelo": "GA 200",
+  "nombre": "Loncin GA 200",
+  "slug": "loncin-ga-200",
+  "tipo": "ATV",
+  "tipoSing": "ATV",
+  "tipoSlug": "atv",
+  "cc": 176,
+  "precio": 2990000,
+  "estado": "Disponible",
+  "desc": "Tipo de motor: Monocilindrico, SOHC, 2 válvulas, 4 T. Cilindrada : 176 cc. Relación de compresión: 9,7:1. Potencia máxima: 12 HP a 8000 rpm. Torque máximo: 13 N.m a 6000 rpm",
+  "specs": [
+   [
+    "Tipo de motor",
+    "Monocilindrico, SOHC, 2 válvulas, 4 T"
+   ],
+   [
+    "Relación de compresión",
+    "9,7:1"
+   ],
+   [
+    "Potencia máxima",
+    "12 HP a 8000 rpm"
+   ],
+   [
+    "Torque máximo",
+    "13 N.m a 6000 rpm"
+   ]
+  ],
+  "img": "img/motos/MOTO-047.webp"
+ },
+ {
+  "id": "MOTO-048",
+  "marca": "Loncin",
+  "marcaSlug": "loncin",
+  "modelo": "GA 300",
+  "nombre": "Loncin GA 300",
+  "slug": "loncin-ga-300",
+  "tipo": "ATV",
+  "tipoSing": "ATV",
+  "tipoSlug": "atv",
+  "cc": 271,
+  "precio": 4190000,
+  "estado": "Disponible",
+  "desc": "Tipo de motor: Monocilindrico, SOHC, 2 válvulas, 4 T. Cilindrada: 271 cc. Relación de compresión: 9,7:1. Potencia máxima: 22,6 HP a 7000 rpm. Torque máximo: 23 N.m a 5500 rpm",
+  "specs": [
+   [
+    "Tipo de motor",
+    "Monocilindrico, SOHC, 2 válvulas, 4 T"
+   ],
+   [
+    "Relación de compresión",
+    "9,7:1"
+   ],
+   [
+    "Potencia máxima",
+    "22,6 HP a 7000 rpm"
+   ],
+   [
+    "Torque máximo",
+    "23 N.m a 5500 rpm"
+   ]
+  ],
+  "img": "img/motos/MOTO-048.webp"
+ },
+ {
+  "id": "MOTO-049",
+  "marca": "Loncin",
+  "marcaSlug": "loncin",
+  "modelo": "GA 300 PRO",
+  "nombre": "Loncin GA 300 PRO",
+  "slug": "loncin-ga-300-pro",
+  "tipo": "ATV",
+  "tipoSing": "ATV",
+  "tipoSlug": "atv",
+  "cc": 271,
+  "precio": 4490000,
+  "estado": "Disponible",
+  "desc": "Tipo de motor: Monocilindrico, SOHC de 2 válvulas, 4T. Cilindrada : 271 cc. Relación de compresión: 9,7:1. Potencia máxima: 22,6 HP a 7000 rpm. Torque máximo: 23 N.m a 5500 rpm",
+  "specs": [
+   [
+    "Tipo de motor",
+    "Monocilindrico, SOHC de 2 válvulas, 4T"
+   ],
+   [
+    "Relación de compresión",
+    "9,7:1"
+   ],
+   [
+    "Potencia máxima",
+    "22,6 HP a 7000 rpm"
+   ],
+   [
+    "Torque máximo",
+    "23 N.m a 5500 rpm"
+   ]
+  ],
+  "img": "img/motos/MOTO-049.webp"
+ },
+ {
+  "id": "MOTO-050",
+  "marca": "Loncin",
+  "marcaSlug": "loncin",
+  "modelo": "DS 250 RALLY",
+  "nombre": "Loncin DS 250 RALLY",
+  "slug": "loncin-ds-250-rally",
+  "tipo": "Adventure",
+  "tipoSing": "Adventure",
+  "tipoSlug": "adventure",
+  "cc": 249,
+  "precio": 3290000,
+  "estado": "Disponible",
+  "desc": "Tipo de motor: Monocilindrico, DOHC, 4 Tiempos , 4 Valvulas. Cilindrada: 249,4cc. Relación de compresión: 9,7:1. Potencia máxima: 24.1 HP a 7,500 rpm. Torque máximo: 22 N.m a 6.000 rpm",
+  "specs": [
+   [
+    "Tipo de motor",
+    "Monocilindrico, DOHC, 4 Tiempos , 4 Valvulas"
+   ],
+   [
+    "Relación de compresión",
+    "9,7:1"
+   ],
+   [
+    "Potencia máxima",
+    "24.1 HP a 7,500 rpm"
+   ],
+   [
+    "Torque máximo",
+    "22 N.m a 6.000 rpm"
+   ]
+  ],
+  "img": "img/motos/MOTO-050.webp"
+ },
+ {
+  "id": "MOTO-008",
+  "marca": "QJ Motor",
+  "marcaSlug": "qj-motor",
+  "modelo": "SRT 800 SX",
+  "nombre": "QJ Motor SRT 800 SX",
+  "slug": "qj-motor-srt-800-sx",
+  "tipo": "Adventure",
+  "tipoSing": "Adventure",
+  "tipoSlug": "adventure",
+  "cc": 799,
+  "precio": 7199000,
+  "estado": "Disponible",
+  "desc": "Maxitrail rutera con gran autonomía, suspensiones regulables y confort para dos pasajeros.",
+  "specs": [],
+  "img": "img/motos/MOTO-008.webp"
+ },
+ {
+  "id": "MOTO-007",
+  "marca": "QJ Motor",
+  "marcaSlug": "qj-motor",
+  "modelo": "SRK 400",
+  "nombre": "QJ Motor SRK 400",
+  "slug": "qj-motor-srk-400",
+  "tipo": "Naked",
+  "tipoSing": "Naked",
+  "tipoSlug": "naked",
+  "cc": 400,
+  "precio": 4790000,
+  "estado": "Disponible",
+  "desc": "Naked bicilíndrica de líneas agresivas, horquilla invertida y doble disco delantero.",
+  "specs": [],
+  "img": "img/motos/MOTO-007.webp"
+ },
+ {
+  "id": "MOTO-025",
+  "marca": "QJ Motor",
+  "marcaSlug": "qj-motor",
+  "modelo": "SRK 125R",
+  "nombre": "QJ Motor SRK 125R",
+  "slug": "qj-motor-srk-125r",
+  "tipo": "Deportivas",
+  "tipoSing": "Deportiva",
+  "tipoSlug": "deportivas",
+  "cc": 125,
+  "precio": 2690000,
+  "estado": "Disponible",
+  "desc": "La SRK 125R es mucho más que una moto de entrada: es tu primer paso al mundo deportivo. Con un diseño inspirado en las grandes cilindradas, su carenado agresivo y la iluminación full LED le dan una presencia única que roba miradas en cada camino. Su motor 125 cc refrigerado por líquido combina eficiencia y agilidad, mientras la suspensión invertida, el chasis ligero y los frenos CBS te entregan seguridad y confianza para atreverte a más. Una moto juvenil y vibrante, pensada para quienes quieren vivir la experiencia deportiva desde el inicio.",
+  "specs": [],
+  "img": "img/motos/MOTO-025.webp"
+ },
+ {
+  "id": "MOTO-026",
+  "marca": "QJ Motor",
+  "marcaSlug": "qj-motor",
+  "modelo": "SRK 25 R",
+  "nombre": "QJ Motor SRK 25 R",
+  "slug": "qj-motor-srk-25-r",
+  "tipo": "Deportivas",
+  "tipoSing": "Deportiva",
+  "tipoSlug": "deportivas",
+  "cc": 250,
+  "precio": 3390000,
+  "estado": "Disponible",
+  "desc": "La SRK 25 R es una moto deportiva de 249 cc con motor monocilíndrico DOHC refrigerado por líquido, 28 HP y caja de 6 velocidades. Suma horquilla invertida, frenos de disco con ABS doble canal Bosch, pantalla TFT a color e iluminación full LED.",
+  "specs": [],
+  "img": "img/motos/MOTO-026.webp"
+ },
+ {
+  "id": "MOTO-027",
+  "marca": "QJ Motor",
+  "marcaSlug": "qj-motor",
+  "modelo": "SRK 550RS",
+  "nombre": "QJ Motor SRK 550RS",
+  "slug": "qj-motor-srk-550rs",
+  "tipo": "Deportivas",
+  "tipoSing": "Deportiva",
+  "tipoSlug": "deportivas",
+  "cc": 550,
+  "precio": 6290000,
+  "estado": "Disponible",
+  "desc": "Si estás listo para comprar tu moto deportiva y dar el siguiente salto en desempeño, la SRK 550 RS marca un antes y un después en el segmento de cilindrada media. Con un potente motor bicilíndrico de 56 HP, caja de 6 velocidades y clutch húmedo, esta motocicleta está pensada para pilotos que buscan algo más que lo convencional: buscan diferenciarse dentro y fuera del asfalto.",
+  "specs": [],
+  "img": "img/motos/MOTO-027.webp"
+ },
+ {
+  "id": "MOTO-028",
+  "marca": "QJ Motor",
+  "marcaSlug": "qj-motor",
+  "modelo": "SRT 550SX touring",
+  "nombre": "QJ Motor SRT 550SX touring",
+  "slug": "qj-motor-srt-550sx-touring",
+  "tipo": "Adventure",
+  "tipoSing": "Adventure",
+  "tipoSlug": "adventure",
+  "cc": 550,
+  "precio": 6690000,
+  "estado": "Disponible",
+  "desc": "La QJMotor SRT 550SX Touring es una moto de aventura diseñada para los que buscan nuevas rutas sin sacrificar potencia ni comodidad. Equipada con un motor bicilíndrico en línea, suspensión Marzocchi y un paquete tecnológico de alto nivel, esta trail está lista para lo que sea: desde caminos rurales hasta travesías de largo aliento. Su pantalla TFT con mirroring, puños calefaccionados y sensor de presión de neumáticos (TPMS) elevan la experiencia a otro nivel.",
+  "specs": [],
+  "img": "img/motos/MOTO-028.webp"
+ },
+ {
+  "id": "MOTO-029",
+  "marca": "QJ Motor",
+  "marcaSlug": "qj-motor",
+  "modelo": "SRT 550 X",
+  "nombre": "QJ Motor SRT 550 X",
+  "slug": "qj-motor-srt-550-x",
+  "tipo": "Adventure",
+  "tipoSing": "Adventure",
+  "tipoSlug": "adventure",
+  "cc": 550,
+  "precio": 6190000,
+  "estado": "Disponible",
+  "desc": "La QJMotor SRT 550SX es una moto de aventura diseñada para los que buscan nuevas rutas sin sacrificar potencia ni comodidad. Equipada con un motor bicilíndrico en línea, suspensión Marzocchi y un paquete tecnológico de alto nivel, esta trail está lista para lo que sea: desde caminos rurales hasta travesías de largo aliento. Su pantalla TFT con mirroring, puños calefaccionados y sensor de presión de neumáticos (TPMS) elevan la experiencia a otro nivel.",
+  "specs": [],
+  "img": "img/motos/MOTO-029.webp"
+ },
+ {
+  "id": "MOTO-030",
+  "marca": "QJ Motor",
+  "marcaSlug": "qj-motor",
+  "modelo": "SRT 600X",
+  "nombre": "QJ Motor SRT 600X",
+  "slug": "qj-motor-srt-600x",
+  "tipo": "Adventure",
+  "tipoSing": "Adventure",
+  "tipoSlug": "adventure",
+  "cc": 554,
+  "precio": 6390000,
+  "estado": "Disponible",
+  "desc": "La QJMotor SRT 600X es la compañera perfecta para viajes largos y aventuras exigentes. Con su potente motor bicilíndrico de 554 cc, suspensiones Marzocchi y neumáticos Metzeler, esta trail ofrece un equilibrio ideal entre rendimiento, tecnología y comodidad.",
+  "specs": [],
+  "img": "img/motos/MOTO-030.webp"
+ },
+ {
+  "id": "MOTO-031",
+  "marca": "QJ Motor",
+  "marcaSlug": "qj-motor",
+  "modelo": "SRT 300DX",
+  "nombre": "QJ Motor SRT 300DX",
+  "slug": "qj-motor-srt-300dx",
+  "tipo": "Adventure",
+  "tipoSing": "Adventure",
+  "tipoSlug": "adventure",
+  "cc": 300,
+  "precio": 3990000,
+  "estado": "Disponible",
+  "desc": "La QJMotor SRT 300 DX es una moto adventure de la familia SRT, pensada para viajar por carretera y caminos de tierra.",
+  "specs": [],
+  "img": "img/motos/MOTO-031.webp"
+ },
+ {
+  "id": "MOTO-032",
+  "marca": "QJ Motor",
+  "marcaSlug": "qj-motor",
+  "modelo": "SRT 450 RX",
+  "nombre": "QJ Motor SRT 450 RX",
+  "slug": "qj-motor-srt-450-rx",
+  "tipo": "Adventure",
+  "tipoSing": "Adventure",
+  "tipoSlug": "adventure",
+  "cc": 450,
+  "precio": 5990000,
+  "estado": "Disponible",
+  "desc": "La QJMotor SRT 450 RX es una moto adventure de estilo rally, pensada para viajar por carretera y salir a los caminos de tierra.",
+  "specs": [],
+  "img": "img/motos/MOTO-032.webp"
+ },
+ {
+  "id": "MOTO-033",
+  "marca": "QJ Motor",
+  "marcaSlug": "qj-motor",
+  "modelo": "TRX 25",
+  "nombre": "QJ Motor TRX 25",
+  "slug": "qj-motor-trx-25",
+  "tipo": "Naked",
+  "tipoSing": "Naked",
+  "tipoSlug": "naked",
+  "cc": 250,
+  "precio": 2890000,
+  "estado": "Disponible",
+  "desc": "La QJMotor TRX 25 es una moto urbana de 250 cc con estilo naked, pensada para moverse con agilidad en el día a día.",
+  "specs": [],
+  "img": "img/motos/MOTO-033.webp"
+ },
+ {
+  "id": "MOTO-034",
+  "marca": "QJ Motor",
+  "marcaSlug": "qj-motor",
+  "modelo": "NX 150",
+  "nombre": "QJ Motor NX 150",
+  "slug": "qj-motor-nx-150",
+  "tipo": "Urbanas",
+  "tipoSing": "Urbana",
+  "tipoSlug": "urbanas",
+  "cc": 148,
+  "precio": 1790000,
+  "estado": "Disponible",
+  "desc": "La QJMotor NX150 combina un diseño deportivo con la practicidad ideal para el uso diario en ciudad. Su motor de 148 cc con inyección electrónica EFI ofrece una conducción eficiente y confiable, mientras que el sistema de frenos de disco delantero y trasero con CBS garantiza un mayor control y seguridad en todo momento.",
+  "specs": [],
+  "img": "img/motos/MOTO-034.webp"
+ },
+ {
+  "id": "MOTO-035",
+  "marca": "QJ Motor",
+  "marcaSlug": "qj-motor",
+  "modelo": "SFA 300 PRO",
+  "nombre": "QJ Motor SFA 300 PRO",
+  "slug": "qj-motor-sfa-300-pro",
+  "tipo": "ATV",
+  "tipoSing": "ATV",
+  "tipoSlug": "atv",
+  "cc": 289,
+  "precio": 4790000,
+  "estado": "Disponible",
+  "desc": "La SFA 300 PRO es un ATV versátil para trabajo y recreación, con un motor monocilíndrico de 289 cc refrigerado por líquido y transmisión CVT, ideal para un uso ágil y sencillo. Su suspensión delantera independiente de doble brazo, la trasera con basculante y los frenos de disco con ABS garantizan control y seguridad en todo terreno.",
+  "specs": [],
+  "img": "img/motos/MOTO-035.webp"
+ },
+ {
+  "id": "MOTO-003",
+  "marca": "Zontes",
+  "marcaSlug": "zontes",
+  "modelo": "ZT 703 RR",
+  "nombre": "Zontes ZT 703 RR",
+  "slug": "zontes-zt-703-rr",
+  "tipo": "Deportivas",
+  "tipoSing": "Deportiva",
+  "tipoSlug": "deportivas",
+  "cc": 699,
+  "precio": 7290000,
+  "estado": "Disponible",
+  "desc": "Deportiva tricilíndrica con electrónica avanzada, frenos radiales y chasis de aluminio.",
+  "specs": [],
+  "img": "img/motos/MOTO-003.webp"
+ },
+ {
+  "id": "MOTO-004",
+  "marca": "Zontes",
+  "marcaSlug": "zontes",
+  "modelo": "ZT 200 G1",
+  "nombre": "Zontes ZT 200 G1",
+  "slug": "zontes-zt-200-g1",
+  "tipo": "Urbanas",
+  "tipoSing": "Urbana",
+  "tipoSlug": "urbanas",
+  "cc": 198,
+  "precio": 2990000,
+  "estado": "Disponible",
+  "desc": "Moto urbana de estilo scrambler, ágil, económica y equipada con iluminación LED.",
+  "specs": [],
+  "img": "img/motos/MOTO-004.webp"
+ },
+ {
+  "id": "MOTO-020",
+  "marca": "Zontes",
+  "marcaSlug": "zontes",
+  "modelo": "ZT 200 U1",
+  "nombre": "Zontes ZT 200 U1",
+  "slug": "zontes-zt-200-u1",
+  "tipo": "Adventure",
+  "tipoSing": "Adventure",
+  "tipoSlug": "adventure",
+  "cc": 200,
+  "precio": 3190000,
+  "estado": "Disponible",
+  "desc": "Tipo de motor Monocilindrico: SOHC, 4 válvulas, 4 Tiempos. Cilindrada: 198cc. Relación de compresión: 12,5:1. Potencia máxima: 21,59HP a 9000 rpm. Torque máximo: 19,0 N.m a 7000 rpm",
+  "specs": [
+   [
+    "Tipo de motor",
+    "Monocilindrico: SOHC, 4 válvulas, 4 Tiempos"
+   ],
+   [
+    "Relación de compresión",
+    "12,5:1"
+   ],
+   [
+    "Potencia máxima",
+    "21,59HP a 9000 rpm"
+   ],
+   [
+    "Torque máximo",
+    "19,0 N.m a 7000 rpm"
+   ]
+  ],
+  "img": "img/motos/MOTO-020.webp"
+ },
+ {
+  "id": "MOTO-021",
+  "marca": "Zontes",
+  "marcaSlug": "zontes",
+  "modelo": "ZT 703 F",
+  "nombre": "Zontes ZT 703 F",
+  "slug": "zontes-zt-703-f",
+  "tipo": "Adventure",
+  "tipoSing": "Adventure",
+  "tipoSlug": "adventure",
+  "cc": 703,
+  "precio": 7890000,
+  "estado": "Disponible",
+  "desc": "Tipo de motor: Tricilíndrico, DOHC, 12 válvulas. Cilindrada: 699cc. Relación de compresión: 13:01. Potencia máxima: 93,7 HP a 10,000 rpm. Torque máximo: 76 Nm a 7,500 rpm",
+  "specs": [
+   [
+    "Tipo de motor",
+    "Tricilíndrico, DOHC, 12 válvulas"
+   ],
+   [
+    "Relación de compresión",
+    "13:01"
+   ],
+   [
+    "Potencia máxima",
+    "93,7 HP a 10,000 rpm"
+   ],
+   [
+    "Torque máximo",
+    "76 Nm a 7,500 rpm"
+   ]
+  ],
+  "img": "img/motos/MOTO-021.webp"
+ },
+ {
+  "id": "MOTO-022",
+  "marca": "Zontes",
+  "marcaSlug": "zontes",
+  "modelo": "ZT 350 T2",
+  "nombre": "Zontes ZT 350 T2",
+  "slug": "zontes-zt-350-t2",
+  "tipo": "Adventure",
+  "tipoSing": "Adventure",
+  "tipoSlug": "adventure",
+  "cc": 348,
+  "precio": 4390000,
+  "estado": "Disponible",
+  "desc": "Tipo de motor: Monocilindrico, DOHC, 4 válvulas, 4 Tiempos. Cilindrada: 348cc. Relación de compresión: 12,3:1. Potencia máxima: 38,9 HP a 9500 rpm. Torque máximo: 32,8 N.m a 7500 rpm",
+  "specs": [
+   [
+    "Tipo de motor",
+    "Monocilindrico, DOHC, 4 válvulas, 4 Tiempos"
+   ],
+   [
+    "Relación de compresión",
+    "12,3:1"
+   ],
+   [
+    "Potencia máxima",
+    "38,9 HP a 9500 rpm"
+   ],
+   [
+    "Torque máximo",
+    "32,8 N.m a 7500 rpm"
+   ]
+  ],
+  "img": "img/motos/MOTO-022.webp"
+ },
+ {
+  "id": "MOTO-023",
+  "marca": "Zontes",
+  "marcaSlug": "zontes",
+  "modelo": "ZT 368T-G",
+  "nombre": "Zontes ZT 368T-G",
+  "slug": "zontes-zt-368t-g",
+  "tipo": "Scooters",
+  "tipoSing": "Scooter",
+  "tipoSlug": "scooters",
+  "cc": 368,
+  "precio": 0,
+  "estado": "Agotado",
+  "desc": "Tipo de motor: Monocilíndrico, SOHC, 4 válvulas. Cilindrada: 367,6cc. Relación de compresión: 11,8:1. Potencia máxima: 38,2 HP a 7,500 rpm",
+  "specs": [
+   [
+    "Tipo de motor",
+    "Monocilíndrico, SOHC, 4 válvulas"
+   ],
+   [
+    "Relación de compresión",
+    "11,8:1"
+   ],
+   [
+    "Potencia máxima",
+    "38,2 HP a 7,500 rpm"
+   ]
+  ],
+  "img": "img/motos/MOTO-023.webp"
+ },
+ {
+  "id": "MOTO-024",
+  "marca": "Zontes",
+  "marcaSlug": "zontes",
+  "modelo": "ZT 368T-E",
+  "nombre": "Zontes ZT 368T-E",
+  "slug": "zontes-zt-368t-e",
+  "tipo": "Scooters",
+  "tipoSing": "Scooter",
+  "tipoSlug": "scooters",
+  "cc": 368,
+  "precio": 0,
+  "estado": "Agotado",
+  "desc": "Tipo de motor: Monocilíndrico, SOHC, 4 válvulas. Cilindrada: 367,6 cc. Relación de compresión: 11,8:1. Potencia máxima: 38,7 HP a 7.500 rpm. Torque máximo: 40 Nm a 6.000 rpm",
+  "specs": [
+   [
+    "Tipo de motor",
+    "Monocilíndrico, SOHC, 4 válvulas"
+   ],
+   [
+    "Relación de compresión",
+    "11,8:1"
+   ],
+   [
+    "Potencia máxima",
+    "38,7 HP a 7.500 rpm"
+   ],
+   [
+    "Torque máximo",
+    "40 Nm a 6.000 rpm"
+   ]
+  ],
+  "img": "img/motos/MOTO-024.webp"
+ },
+ {
+  "id": "MOTO-057",
+  "marca": "Keeway",
+  "marcaSlug": "keeway",
+  "modelo": "M250",
+  "nombre": "Keeway M250",
+  "slug": "keeway-m250",
+  "tipo": "Deportivas",
+  "tipoSing": "Deportiva",
+  "tipoSlug": "deportivas",
+  "cc": 250,
+  "precio": 2890000,
+  "estado": "Disponible",
+  "desc": "Despierta tu espíritu deportivo con la Keeway M250, una moto pensada para ofrecerte un rendimiento emocionante y una maniobrabilidad precisa. Con un motor ágil de 250cc y sistema ABS de doble canal para un control seguro, la M250 combina un diseño moderno con la practicidad del día a día. Maneja con pasión. Siente la Keeway M250: puro rendimiento y un valor que no se compara.",
+  "specs": [],
+  "img": "img/motos/MOTO-057.webp"
+ },
+ {
+  "id": "MOTO-058",
+  "marca": "Keeway",
+  "marcaSlug": "keeway",
+  "modelo": "TX 150",
+  "nombre": "Keeway TX 150",
+  "slug": "keeway-tx-150",
+  "tipo": "Adventure",
+  "tipoSing": "Adventure",
+  "tipoSlug": "adventure",
+  "cc": 150,
+  "precio": 1690000,
+  "estado": "Disponible",
+  "desc": "La exclusiva motocicleta de enduro de Keeway, la TX 150, despliega su espíritu aventurero en cada ruta. Con su horquilla de largo recorrido, chasis agresivo y generoso espacio libre, eleva las capacidades de esta máquina de doble deporte a nuevos niveles. Ya sea que estés abriendo tu libro de mapas o la puerta del garaje, emocionantes expediciones en dos ruedas te esperan, y la TX 150 es tu elección definitiva.",
+  "specs": [],
+  "img": "img/motos/MOTO-058.webp"
+ }
+]

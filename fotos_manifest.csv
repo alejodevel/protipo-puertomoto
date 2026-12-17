@@ -1,0 +1,59 @@
+﻿id,fuente,url_origen,resolucion_original,resolucion_final,confianza_coincidencia,fondo,observaciones
+MOTO-001,kovemoto.com/kove-450rr,https://www.kovemoto.com/wp-content/uploads/2026/07/450RR-white-01.webp,1800x1200,1400x873,alta,alpha original,Sitio global del fabricante
+MOTO-002,kovemoto.com/kove-800x-rally,https://www.kovemoto.com/wp-content/uploads/2026/07/800x-rally-green-01.webp,1800x1200,1400x1007,alta,alpha original,Sitio global del fabricante (sin sitio Kove Chile)
+MOTO-003,zontes.eu/it-it/moto/703rr-my26,https://zontes.eu/wp-content/uploads/2026/10/ZT703-RR-ETC-Red-5-scaled.jpg,2560x1707,1400x1134,alta,rembg,Distribuidor oficial europeo (Imoto Chile bloquea acceso automático); MY26
+MOTO-004,bikeup.uy (concesionario y servicio oficial Zontes Uruguay),https://cdn.nibiru.services/bikeupuy/uploads/images/202511/img_1920x_4ecc5aac_1763678818.jpg,1920x1920,1400x1201,alta,rembg,"Única foto en alta publicada; color gris, vista 3/4 frontal"
+MOTO-005,"bajajauto.com/es-cl (Pulsar NS400Z, Racing Red)",https://cdn.bajajauto.com/es-cl/-/media/globalbajajauto/common-media/360/bikes/pulsar/ns-400/racing-red/01.webp,1863x1304,1400x985,alta,alpha original,
+MOTO-006,"bajajauto.com/es-cl (Dominar 400, 360° Canyon Red)",https://cdn.bajajauto.com/es-cl/-/media/globalbajajauto/common-media/360/latam/dominar-400/canyon-red/00.webp,1200x840,990x672,media,alpha original,Página oficial Chile de Dominar 400; la versión ADV de Puerto Moto trae parabrisas/defensas/parrilla: confirmar accesorios
+MOTO-007,procircuit.cl /products/qj-srk-400,https://cdn.shopify.com/s/files/1/0618/7109/6000/files/qjmotor-srk-400-7509374.jpg?v=1793870406,2048x1365,1400x923,alta,rembg,
+MOTO-008,procircuit.cl (importador QJ Motor Chile) /products/qj-800-sx,https://cdn.shopify.com/s/files/1/0618/7109/6000/files/adventure-qjmotor-srt-800-sx-3944796.jpg?v=1787602688,2048x1365,1400x958,alta,rembg,
+MOTO-009,haojue.cl/moto/afr125,https://haojue.cl/wp-content/uploads/2026/01/Scooter-Haojue-plateado-sin-defensas.png,1535x1024,1271x865,alta,rembg,
+MOTO-010,euromot.cl/moto/adv-350,https://euromot.cl/wp-content/uploads/2026/08/imgi_1_adv35-negro.png,576x384,536x376,alta,rembg,Resolución original baja (576 px)
+MOTO-011,loncin.cl/producto/234/xwolf-700,https://www.localnet.cl/loncin/products/234-1710444357_Xwolf700_fondo2.jpg,677x365,493x354,alta,rembg,Resolución original baja (677x365) con fondo degradado
+MOTO-012,lifan.cl/scooter/kpv150-lf150t8,https://lifan.cl/images/productos/KPV150%20LF150T-8/FINAL_KPV_150_Gris_AR500727-01_1024x1024.webp,816x759,880x794,alta,rembg,
+MOTO-013,"bajajauto.com/es-cl (Pulsar N250, Glossy Racing Red)",https://cdn.bajajauto.com/es-cl/-/media/globalbajajauto/common-media/360/bikes/pulsar/n-250/nepal-new/glossy-racing-red/00.webp,1000x700,897x644,alta,alpha original,
+MOTO-014,"bajajauto.com/es-cl (Pulsar NS200 UG2, rojo)",https://cdn.bajajauto.com/es-cl/-/media/globalbajajauto/common-media/360/peru/peru-new/pulsar-ns-200-ug2/red/00.webp,1001x700,960x639,alta,alpha original,
+MOTO-015,"bajajauto.com/es-cl (Pulsar NS160 UG2, rojo)",https://cdn.bajajauto.com/es-cl/-/media/globalbajajauto/common-media/360/peru/peru-new/pulsar-ns-160-ug2/red/00.webp,1001x700,978x667,alta,alpha original,
+MOTO-016,"bajajauto.com/es-gt (Pulsar NS125 LatAm, rojo)",https://cdn.bajajauto.com/es-gt/-/media/globalbajajauto/common-media/360/latam/pulsar-ns-125/red/00.webp,1000x700,911x624,alta,alpha original,No está en bajajauto.com/es-cl; se usó la ficha LatAm oficial
+MOTO-017,kovemoto.com/kove-450-rally-ex,https://www.kovemoto.com/wp-content/uploads/2026/07/450rally-red-01-1.webp,1800x1200,1400x1033,media,alpha original,Fabricante lista 450 Rally EX/RE; se usó la EX
+MOTO-018,kovemoto.com/kove-800x-pro,https://www.kovemoto.com/wp-content/uploads/2026/07/800x-pro-black-01.png,1920x1280,1400x921,alta,alpha original,Sitio global del fabricante
+MOTO-019,kovemoto.com/800x-touring,https://www.kovemoto.com/wp-content/uploads/2026/08/800X-TOURING-white-01.png,1800x1200,1400x953,alta,rembg,Sitio global del fabricante
+MOTO-020,zontesmexico.com/modelo/ui-200,https://zontesmexico.com/wp-content/uploads/2024/04/zontes-u1-200-L-1-scaled-1.jpg,2560x2048,1400x908,alta,rembg,Importador oficial México
+MOTO-021,zontes.eu/it-it/moto/703f-my26,https://zontes.eu/wp-content/uploads/2026/06/custom-range-slider_single1-2.jpg,1920x1280,1400x951,alta,rembg,"MY26; se tapó el texto ""19”"" de la esquina"
+MOTO-022,zontesmexico.com/modelo/t2-350,https://zontesmexico.com/wp-content/uploads/2024/02/t2350-naranja-1.jpg,1500x974,1400x945,alta,rembg,Importador oficial México
+MOTO-023,zontes.eu/it-it/scooter/368g-my26,https://zontes.eu/wp-content/uploads/2026/04/ZT368T-G-ETC-Grey-3-dimensioni-grandi.jpeg,1280x853,852x732,alta,rembg,MY26
+MOTO-024,zontes.eu/it-it/scooter/368e-my26,https://zontes.eu/wp-content/uploads/2026/04/ZT368T-E-ETC-Grey-1-dimensioni-grandi.jpeg,1280x853,982x662,alta,rembg,MY26
+MOTO-025,procircuit.cl /products/qj-srk-125-r,https://cdn.shopify.com/s/files/1/0618/7109/6000/files/deportiva-qjmotor-srk-125-r-7709195.jpg?v=1787602689,2048x1365,1400x905,alta,rembg,
+MOTO-026,procircuit.cl /products/qj-srk-25-r,https://cdn.shopify.com/s/files/1/0618/7109/6000/files/qjmotor-srk-25-r-9721747.png?v=1795063522,2048x1491,1400x936,alta,rembg,
+MOTO-027,procircuit.cl /products/qj-srk-550-rs,https://cdn.shopify.com/s/files/1/0618/7109/6000/files/qjmotor-srk-550-rs-5505555.png?v=1792666687,1254x1254,1335x946,alta,alpha original,
+MOTO-028,procircuit.cl /products/adventure-qjmotor-srt-550-sx-touring,https://cdn.shopify.com/s/files/1/0618/7109/6000/files/adventure-qjmotor-srt-550-sx-touring-4440405.jpg?v=1787601908,2048x1365,1400x939,alta,rembg,
+MOTO-029,procircuit.cl /products/qj-srt-550sx,https://cdn.shopify.com/s/files/1/0618/7109/6000/files/qj-srt-550-sx-3763647.jpg?v=1779833649,1672x1151,1400x950,media,rembg,"Procircuit no publica ""SRT 550 X"": se usó la SRT 550 SX sin maletas (la descripción del catálogo también es de la 550SX)"
+MOTO-030,procircuit.cl /products/qj-srt-600x,https://cdn.shopify.com/s/files/1/0618/7109/6000/files/adventure-qjmotor-srt-600-x-9568553.jpg?v=1787602689,2048x1365,1400x989,alta,rembg,
+MOTO-031,procircuit.cl /products/qj-srt-300dx,https://cdn.shopify.com/s/files/1/0618/7109/6000/files/qjmotor-srt-300-dx-5777761.jpg?v=1797054785,2006x1338,1400x946,alta,rembg,
+MOTO-032,procircuit.cl /products/qj-srt-450rx,https://cdn.shopify.com/s/files/1/0618/7109/6000/files/qjmotor-srt-450-rx-3323992.jpg?v=1797054785,1595x1064,1400x975,alta,rembg,
+MOTO-033,procircuit.cl /products/qj-trx-25,https://cdn.shopify.com/s/files/1/0618/7109/6000/files/qjmotor-trx-25-1441332.png?v=1793869747,1300x1300,1320x931,alta,rembg,
+MOTO-034,procircuit.cl /products/qj-nx150,https://cdn.shopify.com/s/files/1/0618/7109/6000/files/adventure-qjmotor-nx-150-5857388.jpg?v=1787602690,2048x1365,1400x897,alta,rembg,
+MOTO-035,procircuit.cl /products/qj-sfa-300-pro,https://cdn.shopify.com/s/files/1/0618/7109/6000/files/qjmotor-sfa-300-pro-9481898.jpg?v=1795496288,1987x1325,1400x1062,alta,rembg,
+MOTO-036,haojue.cl/moto/dk150s,https://haojue.cl/wp-content/uploads/2026/10/imgi_3_ka-150-rojo.png,2000x1333,1400x924,alta,rembg,
+MOTO-037,haojue.cl/moto/dl160,https://haojue.cl/wp-content/uploads/2021/07/DL160-naranjo.jpg,1000x667,905x634,alta,rembg,
+MOTO-038,haojue.cl/moto/new-dr300,https://haojue.cl/wp-content/uploads/2026/01/NEW-DR300-rojo.jpg,1000x667,931x551,alta,rembg,"Ficha ""New DR300"" (modelo vigente)"
+MOTO-039,haojue.cl/moto/nk-160-proximamente,https://haojue.cl/wp-content/uploads/2026/07/imgi_1_NK160-rojo.png,1000x667,933x652,alta,rembg,"En haojue.cl figura como ""próximamente"""
+MOTO-040,euromot.cl/moto/rex150-cbs,https://euromot.cl/wp-content/uploads/2021/02/Rex150-roja-1920x1280-jpg.jpg,1920x1280,1400x946,alta,rembg,
+MOTO-041,euromot.cl/moto/adv-300,https://euromot.cl/wp-content/uploads/2026/09/imgi_3_imgi_1_ADV300EUROMOT-rojo.png,577x385,530x405,alta,rembg,Resolución original baja (577 px)
+MOTO-042,loncin.cl/producto/232/xwolf-230,https://www.localnet.cl/loncin/products/232-1710444178_Xwolf230_fondo2.jpg,677x365,454x347,alta,rembg,Resolución original baja (677x365)
+MOTO-043,loncinorv.co.uk (importador Loncin Reino Unido),https://www.loncinorv.co.uk/wp-content/uploads/2026/05/Loncin_XWolf_300_L7e_orange_vr.jpg,1280x800,1055x814,alta,rembg,"Versión L7e europea, color naranja"
+MOTO-044,loncin.cl/producto/237/xwolf550l-camu,https://www.localnet.cl/loncin/products/237-1727980920_Xwolf550L-camu2.jpg,677x365,452x323,alta,rembg,"Resolución original baja (677x365), versión camuflaje"
+MOTO-045,loncin.cl/producto/234/xwolf-700,https://www.localnet.cl/loncin/products/234-1710444357_Xwolf700_fondo2.jpg,677x365,493x354,alta,rembg,"Duplicado de MOTO-011 (misma XWOLF 700L), misma foto"
+MOTO-046,loncin.cl/producto/239/xwolf-1000,https://www.localnet.cl/loncin/products/239-1753468190_xwolf100-azul1.jpg,677x365,392x295,alta,rembg,Resolución original baja (677x365)
+MOTO-047,loncin.cl/producto/227/ga200,https://www.localnet.cl/loncin/products/227-1710442669_GA200_naranja2_fondo.jpg,677x365,388x348,alta,rembg,Resolución original baja (677x365)
+MOTO-048,loncin.cl/producto/226/ga300,https://www.localnet.cl/loncin/products/226-1710443130_GA300-A_fondo.jpg,677x365,440x363,alta,rembg,Resolución original baja (677x365)
+MOTO-049,loncin.cl/producto/229/ga300pro,https://www.localnet.cl/loncin/products/229-1710443193_Motos_fondo.jpg,677x365,491x361,alta,rembg,Resolución original baja (677x365)
+MOTO-050,loncin.cl/producto/238/ds250,https://www.localnet.cl/loncin/products/238-1727981087_DS250_negra.jpg,677x365,440x326,alta,rembg,Resolución original baja (677x365)
+MOTO-051,lifan.cl/multiproposito/kpt-400-lf4002,https://lifan.cl/images/productos/KPT%20400%20LF400-2/galeria/KPT400_1024x1024%201.webp,1024x1024,935x714,alta,rembg,Con maletas (así la muestra lifan.cl)
+MOTO-052,lifan.cl/multiproposito/xpect-250-lf250gy3,https://lifan.cl/images/productos/X-PECT%20250%20LF250GY-3/ROJA_1024x1024.webp,723x503,779x559,alta,rembg,Imagen original con borde muy justo
+MOTO-053,lifan.cl/urbana/ss2-lf15010e,https://lifan.cl/images/productos/SS2%20LF150-10E/FINAL_SS2_Blanca_AR500666-01_1024x1024.webp,813x766,877x807,alta,rembg,
+MOTO-054,lifan.cl/urbana/v16s-lf250r,https://lifan.cl/images/productos/V16-S%20LF250-R/FINAL_LF250-R_Roja_AR500586-01_1024x1024%201.png,890x721,958x765,alta,rembg,
+MOTO-055,lifan.cl/atv/atv-650-landforce,https://lifan.cl/images/productos/ATV%20650%20LANDFORCE/6502_1024x1024_2.png,689x538,743x586,alta,rembg,
+MOTO-056,lifan.cl/scooter/liberty-lf150t12c,https://lifan.cl/images/productos/LIBERTY%20LF150T-12C/LF150T12CBL_4_1_1024x1024_2.png,897x612,967x680,alta,rembg,
+MOTO-057,keeway.com/cl-es/products/m250,https://media.keeway.com/keeway-3-0/media/6441/2560x2180-2.png,1101x938,1114x683,alta,alpha original,
+MOTO-058,keeway.com/cl-es/products/tx-150,https://media.keeway.com/keeway-3-0/media/1362/2560x2180-(112).png,2560x2180,1400x1026,alta,alpha original,
