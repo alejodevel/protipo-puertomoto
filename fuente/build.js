@@ -163,14 +163,22 @@ const faqSchema = qa => ({ '@context': 'https://schema.org', '@type': 'FAQPage',
 const faqHtml = qa => `<div class="faq">${qa.map(([q, a], i) => `<details${i === 0 ? ' open' : ''}><summary>${q}</summary><p>${a}</p></details>`).join('')}</div>`;
 const crumbs = (items, root) => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map(([n, p], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: SITE + '/' + p })) });
 const crumbHtml = (items, root) => `<nav class="crumb" aria-label="Migas de pan">${items.map(([n, p], i) => i < items.length - 1 ? `<a href="${root}${p}">${n}</a><span>/</span>` : `<span>${n}</span>`).join('')}</nav>`;
-const pageHead = (root, items, h1, lead, bg) => `<section class="ph${bg ? ' ph--img' : ''}">${bg ? foto(root, bg, { cls: 'ph__bg', eager: true }) : ''}<div class="wrap">${crumbHtml(items, root)}<h1>${h1}</h1><p>${lead}</p></div></section>`;
+// bg: nombre de foto ambiental, o lista de motos (catálogo, marca, tipo) que se muestran a la derecha
+const motoImg = (r, d, cls, eager) => `<img class="${cls}" src="${r}${sm(d)}" srcset="${r}${sm(d)} 720w, ${r}${d.img} 1400w" sizes="(max-width:760px) 70vw, 34vw" alt="${esc(d.nombre)}" width="1400" height="935"${eager ? ' fetchpriority="high"' : ''} decoding="async">`;
+const pickMotos = (list, n) => [...list].filter(HAS).sort((a, b) => ((VIT.indexOf(a.id) + 1) || 99) - ((VIT.indexOf(b.id) + 1) || 99)).slice(0, n);
+const pageHead = (root, items, h1, lead, bg) => {
+  const ms = Array.isArray(bg) && bg.length ? bg : null;
+  if (Array.isArray(bg) && !bg.length) bg = 'hero-ruta';
+  const media = ms ? `<div class="ph__motos ph__motos--${ms.length}">${ms.map((d, i) => motoImg(root, d, `ph__m ph__m--${i}`, i === 0)).join('')}</div>` : bg ? foto(root, bg, { cls: 'ph__bg', eager: true }) : '';
+  return `<section class="ph${ms ? ' ph--motos' : bg ? ' ph--img' : ''}">${media}<div class="wrap">${crumbHtml(items, root)}<h1>${h1}</h1><p>${lead}</p></div></section>`;
+};
 
 const dataJson = (r, list) => JSON.stringify(list.map(d => ({ id: d.id, nombre: d.nombre, marca: d.marca, marcaSlug: d.marcaSlug, tipo: d.tipo, tipoSing: d.tipoSing, tipoSlug: d.tipoSlug, cc: d.cc, precio: d.precio, estado: d.estado, specs: d.specs, url: motoUrl(d, r) }))).replace(/</g, '\\u003c');
 
 /* ---------- Catálogo (también marca/tipo) ---------- */
-function catalogBody(root, list, { h1, lead, items, seo, full }) {
+function catalogBody(root, list, { h1, lead, items, seo, full, motos }) {
   const facet = (name, arr, key) => arr.map(([s, n]) => `<label class="opt" data-v="${s}"><input type="checkbox" value="${s}"> ${n}<span></span></label>`).join('');
-  return `${pageHead(root, items, h1, lead, 'sur-bosque')}
+  return `${pageHead(root, items, h1, lead, motos || ['MOTO-026', 'MOTO-021', 'MOTO-005'].map(id => byId[id]))}
 <div class="wrap"><div class="cat">
   <aside class="flt" aria-label="Filtros">
     <div class="flt__h"><b>Filtros</b><span><button type="button" id="reset">Limpiar</button> <button type="button" class="dr-x" aria-label="Cerrar">✕</button></span></div>
@@ -311,7 +319,7 @@ function landing(kind, slug, name) {
   const lead = `${list.length} ${list.length === 1 ? 'modelo' : 'modelos'} ${isM ? 'de ' + name : 'en catálogo'}.${from}`;
   const other = (isM ? marcas : tipos).filter(([s]) => s !== slug).map(([s, n]) => `<a href="../../${kind}/${s}/">${isM ? 'Motos ' + n : n}</a>`).join('');
   const seo = `<div class="seo"><h2>${isM ? `${name} en Puerto Moto` : name}</h2><p>${isM ? `Puerto Moto, en Puerto Montt desde 2008, tiene ${list.length} ${list.length === 1 ? 'modelo' : 'modelos'} de ${name} en catálogo (${[...new Set(list.map(d => d.tipo))].join(', ').toLowerCase()}).` : `Revisa las ${name.toLowerCase()} disponibles en Puerto Moto, Puerto Montt: ${list.length} ${list.length === 1 ? 'modelo' : 'modelos'} de ${[...new Set(list.map(d => d.marca))].join(', ')}.`} Cotiza por WhatsApp, financia con crédito Autofin o tarjeta de crédito y te la despachamos de Temuco a Puerto Natales. Garantía de hasta ${GARANTIA} en la mayoría de los modelos y taller propio para tus mantenciones.</p><div class="lnk">${other}<a href="../../motos/">Todo el catálogo</a></div></div>`;
-  const body = `${pageHead('../../', [['Inicio', ''], ['Catálogo', 'motos/'], [name, `${kind}/${slug}/`]], h1, lead, 'hero-ruta')}
+  const body = `${pageHead('../../', [['Inicio', ''], ['Catálogo', 'motos/'], [name, `${kind}/${slug}/`]], h1, lead, pickMotos(list, 2))}
 <div class="wrap" style="padding-block:clamp(24px,3.4vw,40px) clamp(40px,5vw,70px)"><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(250px,1fr))">${list.map(d => card(d, '../../')).join('')}</div>${seo}</div>`;
   add(`${kind}/${slug}/index.html`, layout({
     root: '../../', path: `${kind}/${slug}/`, title: `${h1} | Puerto Moto`, desc: `${h1}: ${list.length} ${list.length === 1 ? 'modelo' : 'modelos'} nuevos.${from} Cotiza por WhatsApp en Puerto Moto.`,

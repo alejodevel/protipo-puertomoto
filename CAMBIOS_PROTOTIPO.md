@@ -123,6 +123,7 @@ Constantes en `build.js`: `HORARIO`, `IG`, `IGH`, `GARANTIA`, `TRANSPORTE`. En e
 | Paneles del home | Render arriba y texto abajo (antes el texto iba sobre el render) | `.pan__ph`, `.pan__b` |
 | "Hecho para el sur" | Leyendas en barra sólida bajo cada foto (antes sobre la foto) | `.ru figcaption` |
 | Cabeceras interiores | Foto a la derecha con fundido; el texto queda sobre fondo sólido. En móvil la foto va arriba y el texto debajo. | `.ph--img`, `.ph__bg` |
+| Cabeceras de Catálogo, Marca y Tipo | En vez de paisaje, motos reales del catálogo a la derecha con brillo rojo: Catálogo muestra 3 (QJ SRK 25 R al frente, Zontes ZT 703 F y Bajaj Pulsar NS 400Z detrás, oscurecidas); Marca y Tipo muestran 2 de esa marca o tipo, priorizando las de la vitrina (`pickMotos`). Sin texto encima; en móvil las motos van arriba. En el tema: usar la imagen destacada de 2–3 motos de la taxonomía. | `.ph--motos`, `.ph__motos`, `.ph__m--0/1/2` |
 | Tarjetas | La foto baja un poco para que "Comparar" no la tape | `.card__ph img` |
 | Vitrina en móvil | Pestañas en una sola línea con deslizamiento | `.tabs` |
 
